@@ -1,0 +1,28 @@
+# Secrets & credentials — NEVER commit
+.env
+*.env
+kaggle.json
+.kaggle/
+*token*
+*secret*
+*password*
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter & IPython runtime files
+.ipynb_checkpoints/
+.ipython/
+.jupyter*/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
